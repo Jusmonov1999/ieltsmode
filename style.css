@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.passage, .questions {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.passage {
+  flex: 1; /* equal space */
+}
+
+.questions {
+  flex: 1; /* equal space */
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+.questions ol li {
+  margin-bottom: 20px; /* space between questions */
+}
+.dropzone {
+  border: 2px dashed #aaa;
+  padding: 10px;
+  margin-top: 5px;
+  min-height: 40px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.draggable {
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: grab;
+}
